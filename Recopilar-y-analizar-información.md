@@ -1,1 +1,1 @@
-d
+las personas no están informadas y si lo están no actúan correctamente
