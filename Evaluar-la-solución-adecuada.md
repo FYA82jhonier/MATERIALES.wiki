@@ -1,0 +1,1 @@
+crear una red para recolectar la contaminación de algunas zonas para evitar sus consecuencias que son: muerte de algunos animales, mal olor y muerte de las zonas verdes y concientizar a las personas de sus impactos ambientales 
