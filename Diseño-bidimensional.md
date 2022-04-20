@@ -1,1 +1,1 @@
-https://raw.githubusercontent.com/FYA82jhonier/MATERIALES/2b4ddc489062b2b3aa12cba7ab163e685a1d8cb9/16504910254733487296531688883294.jpg
+![vista 1](https://user-images.githubusercontent.com/101755089/164330099-566b8cc7-95a3-4df9-926b-d4dc231caf01.jpg)
