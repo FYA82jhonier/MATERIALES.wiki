@@ -1,1 +1,1 @@
-las personas no están informadas y si lo están no actúan correctamente
+Esta wiki esta creada para la realización de nuestro proyecto que busca como fin busca una solución o soluciones para disminuir la contaminación de los ríos en medellin o la mayor parte de los ríos de medellin. 
