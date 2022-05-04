@@ -4,3 +4,7 @@ Para disminuir la contaminación en algunas zonas o sectores, también consentir
 Plan de trabajo:
 ![k](https://user-images.githubusercontent.com/101755154/166523493-5359f633-74fc-4d76-b069-7bb532ac6e32.png)
 
+![WhatsApp Image 2022-05-04 at 5 02 45 PM](https://user-images.githubusercontent.com/101755089/166833614-f76e61b1-b48b-4112-bb77-af65cae22d1b.jpg)
+
+![WhatsApp Image 2022-05-04 at 5 02 46 PM (1)](https://user-images.githubusercontent.com/101755089/166833624-bacc3841-79af-446f-84b6-8b803d04a016.jpg)
+
