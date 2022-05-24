@@ -11,5 +11,5 @@
 ![16522074389595324106875616971379](https://user-images.githubusercontent.com/101755089/167699673-b306ec34-e83b-4530-b1e8-cfe2d4bd60a5.jpg)
 
 ![red](https://user-images.githubusercontent.com/101943992/170101175-c0884bc5-c5c9-4fa3-8efb-6d652ac09e94.png)
-![SEXO](https://user-images.githubusercontent.com/105824060/170105789-98048ff3-a4c2-4fbc-81bb-296ba6c6952b.png)
+
 
