@@ -21,6 +21,3 @@ MATERIALES:
 
 
 
-Plan de trabajo:
-![k](https://user-images.githubusercontent.com/101755154/166523493-5359f633-74fc-4d76-b069-7bb532ac6e32.png)
-
