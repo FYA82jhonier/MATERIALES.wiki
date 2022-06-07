@@ -4,3 +4,4 @@ Esta wiki esta creada para la realización de nuestro proyecto que busca como fi
 por que se planteo el proyecto
 el proyecto se planteo para tratar de solucionar los problemas de la contaminación, desborde y mal olor del rio.
  
+![image](https://user-images.githubusercontent.com/101755154/172456266-509c338c-0ab8-474a-90af-569a9d21e5e9.png)
