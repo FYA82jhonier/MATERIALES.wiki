@@ -21,5 +21,6 @@ MATERIALES:
 poleas.
 ![image](https://user-images.githubusercontent.com/101755154/172456593-80c1a94f-7c83-4964-bc48-f4d889820b0d.png)
 
+![image](https://user-images.githubusercontent.com/101943992/172460469-11f5f8b1-8bf6-4431-bf74-e929a072d77d.png)
 
 
