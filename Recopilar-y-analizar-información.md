@@ -7,3 +7,4 @@ el proyecto se planteo para tratar de solucionar los problemas de la contaminaci
 ![image](https://user-images.githubusercontent.com/101755154/172456266-509c338c-0ab8-474a-90af-569a9d21e5e9.png)
 ![image](https://user-images.githubusercontent.com/101755154/172456349-5f00b430-8d0d-4b17-8622-d3499e5bc932.png)
 ![](https://revistas.unal.edu.co/index.php/dyna/article/download/38234/html_32/207096)
+![](https://www.udea.edu.co/wps/wcm/connect/udea/b86fcafb-548d-444e-8120-4e572a31b9eb/6/tablatres.jpg?MOD=AJPERES)
