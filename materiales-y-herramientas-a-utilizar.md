@@ -18,6 +18,8 @@ MATERIALES:
 
 ![image](https://user-images.githubusercontent.com/101755089/159380943-3f8787f1-6790-4c05-8ab1-9926993df769.png)
  
+poleas.
+![image](https://user-images.githubusercontent.com/101755154/172456593-80c1a94f-7c83-4964-bc48-f4d889820b0d.png)
 
 
 
