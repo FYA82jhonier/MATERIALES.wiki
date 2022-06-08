@@ -1,0 +1,1 @@
+para solucionar el problema y arreglar los rios que estan tan contaminados y darle solucion a los rios que estan muy contaminados y bajar el porcentaje de la contaminacion y tambien elegimos a las personas para que nos ayuden a recolectar y quitatar toda la basura y poder elegir la solucion mas adecuada                                    
