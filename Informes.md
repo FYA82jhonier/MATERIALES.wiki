@@ -1,2 +1,3 @@
-
- 
+La wiki fue creada para nuestro proyecto que busca la solución mas adecuada para baja el porcentaje de contaminación en el agua de robledo Aures. Decidimos que nuestro proyecto tendría materiales reciclables como el plástico y otras herramientas como  cuerdas, clavos, poleas, palos y una red.
+También tuvimos otras posibles soluciones como "informa a las personas correctamente sobre la contaminación y el reciclaje"  "formula campañas de colección de reciclaje" pero decidimos que una mejor solución seria hacer una red la cual pudiera recoger la máxima cantidad de basura posibles.
+Cada uno un diseño propio para red y se repartieron los roles a cada uno de los integrantes. 
